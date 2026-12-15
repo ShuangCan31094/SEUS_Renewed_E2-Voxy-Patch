@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "uniforms": [
+    "viewWidth",
+    "viewHeight",
+    "frameCounter",
+    "frameTimeCounter",
+    "cameraPosition",
+    "vxModelView",
+    "vxModelViewInv",
+    "vxViewProjInv",
+    "vxProjInv"
+  ],
+  "samplers": {
+    "noisetex": "sampler2D"
+  },
+  "opaqueDrawBuffers": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "translucentDrawBuffers": [
+    0,
+    3,
+    4
+  ],
+  "blending": {
+    "-1": "SRC_ALPHA ONE_MINUS_SRC_ALPHA ONE ONE_MINUS_SRC_ALPHA",
+    "1": "off",
+    "2": "off"
+  }
+}
