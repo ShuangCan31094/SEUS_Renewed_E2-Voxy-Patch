@@ -1,0 +1,78 @@
+option.ENABLE_SOFT_SHADOWS=柔和阴影
+option.VARIABLE_PENUMBRA_SHADOWS=可变半影阴影
+option.COLORED_SHADOWS=彩色阴影
+option.PIXEL_SHADOWS=像素锁定阴影
+option.TEXTURE_RESOLUTION=材质分辨率
+option.AUTO_NORMAL_SPEC=自动法线/高光贴图
+option.AUTO_NORMAL_STRENGTH=自动法线强度
+option.ATMOSPHERIC_SCATTERING=大气散射
+option.CREPUSCULAR_RAYS=丁达尔效应（体积光）
+option.FORCE_WET_EFFECT=强制湿润效果
+option.HQ_VOLUMETRIC_CLOUDS=高质量体积云
+option.VOLUMETRIC_CLOUDS=体积云
+option.PARALLAX=视差遮蔽贴图
+option.PARALLAX_SHADOW=视差自阴影
+option.ENABLE_SSAO=屏幕空间环境光遮蔽 (SSAO)
+option.GI=全局光照 (GI)
+option.SMOOTH_CLOUDS=平滑云层
+option.shadowMapResolution=阴影分辨率
+option.shadowDistance=阴影距离
+option.GI_ARTIFACT_REDUCTION=GI 噪点消除
+option.GI_QUALITY=GI 质量
+option.GI_RENDER_RESOLUTION=GI 渲染分辨率
+option.GI_RADIUS=GI 采样半径
+option.WATER_PARALLAX=水面视差
+option.WATER_CAUSTICS=水底焦散
+option.ATMOSPHERIC_HAZE=大气雾霾
+option.RAYLEIGH_AMOUNT=大气密度
+option.TORCHLIGHT_BRIGHTNESS=火把亮度
+option.TORCHLIGHT_COLOR_TEMPERATURE=火把色温
+option.TORCHLIGHT_FILL=火把补光
+option.MOTION_BLUR=动态模糊
+option.TONEMAP_STRENGTH=色调映射强度
+option.BRIGHTNESS_LEVEL=亮度等级
+
+option.PARALLAX_HQ=高精度视差
+option.PARALLAX_DEPTH=视差深度
+
+option.SUNLIGHT_INTENSITY=阳光强度
+
+option.RAIN_SPLASH_EFFECT=雨滴涟漪效果
+option.RAIN_SPLASH_BILATERAL=雨滴涟漪纹理过滤
+option.ENTITY_STATUS_COLOR=实体状态颜色
+
+option.BLOOM_AMOUNT=泛光强度
+option.MICRO_BLOOM=微泛光
+option.TONEMAP_CURVE=色调映射曲线
+option.EXPOSURE=曝光度
+option.GAMMA=伽马值
+option.LUMA_GAMMA=亮度伽马
+option.SATURATION=饱和度
+option.WHITE_CLIP=高光裁切
+
+option.TAA_ENABLED=时间性抗锯齿 (TAA)
+option.TAA_SOFTNESS=TAA 柔和度
+option.TAA_AGGRESSIVE=强力 TAA
+option.SHARPENING=画面锐化
+
+option.VC_MARCHING=体积云步进方式
+
+option.TONEMAP_OPERATOR=色调映射算法
+value.TONEMAP_OPERATOR.SEUSTonemap=SEUS
+value.TONEMAP_OPERATOR.SEUSTonemap2=SEUS 2
+value.TONEMAP_OPERATOR.HableTonemap=Hable
+value.TONEMAP_OPERATOR.ACESTonemap=ACES
+value.TONEMAP_OPERATOR.ACESTonemap2=ACES2
+value.TONEMAP_OPERATOR.LottesTonemap=Lottes
+
+profile.LOW=低
+profile.MEDIUM=中
+profile.HIGH=高
+profile.ULTRA=极高
+profile.EXTREME=极致
+
+screen.ATMOSPHERICS=大气效果设置
+screen.LIGHTING=光照与阴影设置
+screen.SURFACE=表面材质设置
+screen.GIADVANCED=全局光照高级设置
+screen.POSTPROCESSING=后期处理设置
