@@ -1,14 +1,14 @@
 # SEUS Renewed E2 + Voxy 行级补丁包
 
-jar 内不含 SEUS Renewed E2 源码，也不含目标 zip 的明文或混淆副本；只保存行级编辑指令、新增行 base64 和 Voxy 适配自身新增文件。运行时读取用户本地原版 `SEUS Renewed E2.zip`，校验 MD5 后重建目标包。
+jar 内不含 SEUS Renewed E2 源码，也不含目标 zip 的明文或混淆副本；只保存行级编辑指令、新增行 base64 和 Voxy 适配自身新增文件。运行时读取用户本地原版 `SEUS_Renewed_E2.zip`，校验 MD5 后重建目标包。
 
 - 目标包：`SEUS_Renewed_E2§b[Voxy支持版].zip`（160 条目，全 DEFLATE，Unix create_system=3），MD5 `01876c1c62a7099bb9b1b84bc7d2ef38`
-- 原版：`SEUS Renewed E2.zip`（MD5 `95b70aa6fdf7f765e9782fc89787ad83`）
+- 原版：`SEUS_Renewed_E2.zip`（MD5 `95b70aa6fdf7f765e9782fc89787ad83`）
 - Java 8 兼容（class major 52）
 
 ## 使用
 
-把原版 `SEUS Renewed E2.zip` 与 `SEUS_Renewed_E2-Voxy.jar` 放同一目录，运行：
+把原版 `SEUS_Renewed_E2.zip` 与 `SEUS_Renewed_E2-Voxy.jar` 放同一目录，运行：
 
 ```bash
 java -jar SEUS_Renewed_E2-Voxy.jar
@@ -29,7 +29,7 @@ java -jar SEUS_Renewed_E2-Voxy.jar
 ## 构建
 
 JDK 8+ 与 `jar` 工具，`bash build.sh`。重建 jar 与发布 jar 二进制 MD5 可能因时间戳不同，但 jar 内条目内容一致，运行输出目标包逐字节一致。
-发布 jar MD5：`d45add653cc59d16d9616ff1528fd542`。
+发布 jar MD5：`4a3602d088e25e2f84e12c6be68f3ea8`。
 
 ## 合规
 

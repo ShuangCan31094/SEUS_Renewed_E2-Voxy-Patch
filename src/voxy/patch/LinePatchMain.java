@@ -34,7 +34,7 @@ import java.util.zip.ZipFile;
  */
 public final class LinePatchMain {
 
-    private static final String ORIG = "SEUS Renewed E2.zip";
+    private static final String ORIG = "SEUS_Renewed_E2.zip";
     private static final String OUT  = "SEUS_Renewed_E2\u00a7b[Voxy\u652f\u6301\u7248].zip";
     private static final String MD5  = "95b70aa6fdf7f765e9782fc89787ad83";
 
