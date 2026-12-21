@@ -35,7 +35,7 @@ O	shaders/gbuffers_entities.vsh
 O	shaders/gbuffers_hand.fsh
 O	shaders/gbuffers_hand.vsh
 A	shaders/gbuffers_hand_water.fsh	shaders__gbuffers_hand_water.fsh
-A	shaders/gbuffers_hand_water.vsh	shaders__gbuffers_hand_water.vsh
+C	shaders/gbuffers_hand_water.vsh	shaders/gbuffers_water.vsh
 O	shaders/gbuffers_skybasic.fsh
 O	shaders/gbuffers_skybasic.vsh
 O	shaders/gbuffers_skytextured.fsh

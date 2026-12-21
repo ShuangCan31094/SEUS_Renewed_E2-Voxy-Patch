@@ -76,3 +76,4 @@ screen.LIGHTING=光照与阴影设置
 screen.SURFACE=表面材质设置
 screen.GIADVANCED=全局光照高级设置
 screen.POSTPROCESSING=后期处理设置
+option.LABPBR=LabPBR 1.3 材质支持
