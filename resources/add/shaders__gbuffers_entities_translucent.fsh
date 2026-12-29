@@ -249,9 +249,8 @@ void main()
 		float transSunDot = dot(transN, transSunDir) * 0.5 + 0.5;
 		float transKeyDot = dot(transN, normalize(vec3(0.35, 0.85, 0.42))) * 0.5 + 0.5;
 		float transShade = clamp(mix(transKeyDot, transSunDot, 0.45) * 0.35 + 0.85, 0.80, 1.15);
-		float transLight = clamp(max(blockLight.x, blockLight.y) * 0.75 + 0.25, 0.25, 1.0);
 		float transA = clamp(albedo.a * 0.58, 0.0, 0.65);
-		vec3 transRgb = clamp(rawAlbedoRgb * transShade * transLight, 0.0, 1.0);
+		vec3 transRgb = clamp(rawAlbedoRgb * transShade, 0.0, 1.0);
 
 		gl_FragData[0] = vec4(0.0, 0.0, 0.0, 0.0);
 		gl_FragData[1] = fragout1;
